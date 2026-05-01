@@ -10,7 +10,7 @@ body {
 }
 
 .card {
-    width: 90%;
+    width: 60%;
     max-width: 80vw;
     background: linear-gradient(135deg, #00feba, #5b548a);
     color: #fff;
@@ -57,7 +57,7 @@ body {
 
 .city-grid{
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 
 .city-temp{
